@@ -12,14 +12,14 @@ Each top-level folder represents a product or service group:
 - ekyc
 - cmot
 - gwmf
-newrelic/dashboard/
-                   ├── mobile/
-                   ├── web/
-                   ├── openapi/
-                   ├── rupeeseed/
-                   ├── ekyc/
-                   ├── cmot/
-                   └── gwmf/
+newrelic/dashboard/;
+                   ├── mobile/;
+                   ├── web/;
+                   ├── openapi/;
+                   ├── rupeeseed/;
+                   ├── ekyc/;
+                   ├── cmot/;
+                   └── gwmf/;
 
 ## How to Export a Dashboard (PROD)
 1. Open New Relic → Dashboards (PROD).
